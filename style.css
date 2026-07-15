@@ -1,0 +1,248 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Light Mode */
+body{
+    background:#f4f4f4;
+    color:#222;
+    transition:.4s;
+}
+
+/* Dark Mode */
+body.dark{
+    background:#111;
+    color:white;
+}
+
+/* Banner */
+.banner{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600");
+    background-size:cover;
+    background-position:center;
+    height:320px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    text-align:center;
+}
+
+.banner h1{
+    font-size:55px;
+}
+
+.banner p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+/* Navigation */
+
+nav{
+    background:#222;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav li{
+    margin:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ffcc00;
+}
+
+/* Dark Mode Button */
+
+#modeToggle{
+    display:block;
+    margin:20px auto;
+    padding:12px 25px;
+    border:none;
+    background:#d30f0f;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+#modeToggle:hover{
+   background:#920c0c;
+}
+
+/* Welcome */
+
+.welcome{
+    text-align:center;
+    padding:40px;
+}
+
+.welcome h2{
+    font-size:35px;
+    margin-bottom:15px;
+}
+
+.welcome p{
+    width:80%;
+    margin:auto;
+    line-height:1.8;
+}
+
+/* Movie Cards */
+
+.categories{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:25px;
+
+    padding:40px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+
+    transition:.4s;
+
+}
+
+.dark .card{
+
+    background:#222;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+}
+
+.card h3{
+
+    text-align:center;
+
+    margin:15px;
+
+}
+
+.card p{
+
+    text-align:center;
+
+    padding:0 15px 20px;
+
+}
+
+.card a{
+
+    display:block;
+
+    width:160px;
+
+    margin:20px auto;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    background:#2196f3;
+
+    color:white;
+
+    padding:10px;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+.card a:hover{
+
+    background:#0d47a1;
+
+}
+
+/* Footer */
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:40px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.banner h1{
+
+font-size:38px;
+
+}
+
+.banner p{
+
+font-size:18px;
+
+}
+
+.welcome p{
+
+width:95%;
+
+}
+
+}
